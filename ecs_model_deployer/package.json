@@ -15,7 +15,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "aws-cdk": "^2.177.0",
-    "aws-cdk-lib": "^2.185.0",
+    "aws-cdk-lib": "^2.245.0",
     "zod": "^3.24.1"
   },
   "devDependencies": {
